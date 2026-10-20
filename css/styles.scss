@@ -150,6 +150,13 @@ header h1 {
     }
 }
 
+/* Make the search button on the blog page smaller */
+[role="search"] button {
+    width: auto;
+    padding: 6px 12px;
+    flex-shrink: 0;
+}
+
 /*footer styles*/
 .footer-social {
     text-align: center;
