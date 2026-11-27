@@ -2,6 +2,7 @@
   "name": "project",
   "version": "1.0.0",
   "source": "home.html",
+  "type": "module",
   "scripts": {
     "start": "parcel --open",
     "build": "parcel build"
@@ -12,11 +13,16 @@
   "description": "Fictional campsite project",
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
-    "parcel": "^2.16.4"
+    "os-browserify": "^0.3.0",
+    "parcel": "^2.16.4",
+    "path-browserify": "^1.0.1",
+    "process": "^0.11.10",
+    "url": "^0.11.4"
   },
   "dependencies": {
     "bootstrap": "^5.2.3",
     "bootstrap-social": "^5.1.1",
+    "dotenv": "^18.0.10",
     "font-awesome": "^4.7.0"
   },
   "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"

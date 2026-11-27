@@ -19,6 +19,7 @@
         <link rel="stylesheet" href="css/styles.scss"/>
         <link rel="stylesheet" href="css/footer.scss"/>
         <link rel="stylesheet" href="css/jumbotron.scss"/>
+        
 
 		<title>Portfolio Project</title>
 	</head>
@@ -51,7 +52,7 @@
                                         <i class="fa fa-home fa-lg"></i> Home
                                     </a>
                                 </li>
-                                <li class="nav-item active" aria-current="page" >
+                                <li class="nav-item" >
                                     <a class="nav-link" href="contact.html">
                                         <i class="fa fa-envelope fa-lg"></i> Contact
                                     </a>
@@ -71,6 +72,11 @@
 										<i class="fa fa-comment fa-lg"></i> Blogs
 									</a>
 								</li>
+                                <li class="nav-item active" aria-current="page">
+                                    <a class="nav-link" href="newsBlog.html">
+                                        <i class="far fa-newspaper fa-lg"></i> News Blog
+								    </a>
+							    </li>
                             </ul>
                             <form class="d-flex" role="search">
                                 <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
@@ -81,22 +87,43 @@
                 </nav>
 
 		
-		<main class="body-message">
-			<div class="container">
-				<div class="row row-content">
-					<div class="col-12">
-                        <hr>
+		<main class="page-container">
+    <header class="page-header">
+        <h1>Your daily news updates</h1>
+        <p>Today's top stories, all in one place.</p>
+    </header>
 
-                        <h2>Latest Blog</h2>
-                        <h6><span class="glyphicon glyphicon-time"></span> Post by Sean Dean, Oct 20, 2026.</h6>
-                        <h6><span class="label label-success">Web</span></h6><br>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, 
-                            quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                        <hr>
-                    </div>
-                </div>
-            </div>
-        </main>
+    <section>
+        <h2>Top Headlines</h2>
+
+        <label for="country">Select a country:</label>
+        <select id="country">
+            <option value="us">United States</option>
+            <option value="gb">United Kingdom</option>
+            <option value="ca">Canada</option>
+            <option value="au">Australia</option>
+        </select>
+
+        <label for="category">Choose a category:</label>
+
+        <select id="category">
+            <option value="business">Business</option>
+            <option value="entertainment">Entertainment</option>
+            <option value="general">General</option>
+            <option value="health">Health</option>
+            <option value="science">Science</option>
+            <option value="sports">Sports</option>
+            <option value="technology">Technology</option>
+        </select>
+
+        <button id="loadNews" type="button">
+            Load news
+        </button>
+
+        <p id="status" role="status"></p>
+        <div id="news" class="news-grid"></div>
+    </section>
+</main>
 
 		<!--Footer for address and social media handles-->
 		<footer class="site-footer">
@@ -121,7 +148,7 @@
 						<i class="fa fa-whatsapp"></i> <br>
 						Copyright ©<span id="spanYear">2026</span> All rights reserved.
 						<p>Disclaimer: This is a fictional portfolio project created for educational purposes.</p>
-						<script>
+						<script src="js/news-blog.js" type="module">
 							const currentYear = new Date().getFullYear();
 							document.getElementById("spanYear").textContent = currentYear;
 						</script>
