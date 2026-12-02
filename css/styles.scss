@@ -89,6 +89,12 @@ header h1 {
     padding: 14px 16px;
 }
 
+ .navbar form[role="search"] input[type="search"] {
+    width: auto;
+    flex: 1 1 auto;
+  }
+
+
 .navbar-list a:hover {
     background-color: $color-secondary;
 }
@@ -149,6 +155,13 @@ header h1 {
         padding-bottom: 1.5rem;
     }
 }
+
+@media (max-width: 500px) {
+  .navbar form[role="search"] {
+    width: 100%;
+  }
+}
+
 /* News blog*/
 
 .page-container {
@@ -217,6 +230,133 @@ button:disabled {
     margin-top: 15px;
 }
 
+/*Blog page styles*/
+
+.panel, .post {
+      background: white;
+      border: 1px solid #e1e5e9;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px #0000000a;
+    }
+
+    label {
+      display: block;
+      margin: 14px 0 6px;
+      font-weight: 600;
+    }
+
+    input, textarea, button {
+      font: inherit;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd2d9;
+      border-radius: 8px;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 12px;
+      padding: 9px 15px;
+      border: 0;
+      border-radius: 8px;
+      background: #1769aa;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #10568d;
+    }
+
+    .post-meta {
+      color: #626b73;
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
+
+    .post-content, .reply-content {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .reply-section {
+      margin: 18px 0 0 16px;
+      padding-left: 16px;
+      border-left: 3px solid #e7edf2;
+    }
+
+    .reply {
+      padding: 10px 0;
+      border-bottom: 1px solid #edf0f2;
+    }
+
+    .reply:last-child {
+      border-bottom: 0;
+    }
+
+    .reply-form {
+      margin-top: 14px;
+    }
+
+    .reply-form textarea {
+      min-height: 75px;
+    }
+
+    .empty-state {
+      color: #626b73;
+      text-align: center;
+      padding: 18px;
+    }
+
+    /*Weather widget styles*/
+
+    #weather {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: auto;
+    color: #fff;
+    gap: 0.5rem;
+
+    #weather-icon {
+        display: inline-flex;
+        align-items: center;
+        font-size: 1rem;
+
+        img {
+            display: block;
+            width: 40px;
+            height: 40px;
+        }
+    }
+
+     #weather-temp,
+    #weather-description {
+        margin-right: 10px;
+        text-align: right;
+    }
+
+    #weather-description {
+        text-transform: capitalize;
+    }
+
+    #weather-details {
+        font-size: 0.8rem;
+    }
+    }
+
+    #weather:hover {
+        opacity: 0.8;
+    }
 
 
 /* Make the search button on the blog page smaller */

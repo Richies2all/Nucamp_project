@@ -32,7 +32,7 @@
 		<!--Header for logo, profiles and nav buttons-->
 		<header class="hero">
 			<div class="content-container">
-				<img src="img/portfolio-logo.png" alt="Logo here" />
+				<img src="img/portfolio.svg" alt="Logo here" />
 				<div class="hero-text">
 					<h1>Portfolio Project</h1>
 				</div>
@@ -41,7 +41,7 @@
 
 		<!-- Navigation bars-->
 
-		 <nav class="navbar navbar-expand-lg bg-light">
+		  <nav class="navbar navbar-expand-lg bg-light">
                     <div class="container-fluid">
                         <a class="navbar-brand" href="#"></a>
                         <button class="navbar-toggler" type="button" 
@@ -57,7 +57,7 @@
                                         <i class="fa fa-home fa-lg"></i> Home
                                     </a>
                                 </li>
-                                <li class="nav-item" >
+                                <li class="nav-item">
                                     <a class="nav-link" href="contact.html">
                                         <i class="fa fa-envelope fa-lg"></i> Contact
                                     </a>
@@ -74,14 +74,14 @@
                                 </li>
 								<li class="nav-item active" aria-current="page">
 									<a class="nav-link" href="blog.html">
-										<i class="fa fa-comment fa-lg"></i> Blogs
+										<i class="fa fa-rss-square"></i> Blogs
 									</a>
 								</li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="newsBlog.html">
-                                        <i class="far fa-newspaper fa-lg"></i> News Blog
-								    </a>
-							    </li>
+								<li class="nav-item">
+									<a class="nav-link" href="newsBlog.html">
+										<i class="fa fa-newspaper-o"></i> News Blog
+									</a>
+								</li>
                             </ul>
                             <form class="d-flex" role="search">
                                 <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
@@ -90,54 +90,32 @@
                         </div>
                     </div>
                 </nav>
-
 		
 		<main class="body-message">
 			<div class="container">
 				<div class="row row-content">
 					<div class="col-12">
                         <h4><small>USERS' POSTS</small></h4>
-                        <div class="d-flex" role="search">
-                            <input class="form-control me-2" type="search" placeholder="Search blog..." aria-label="Search">
-                            <button class="btn btn-outline-info flex-shrink-0" type="button" aria-label="Search">
-                                <i class="bi bi-search"></i>
-                            </button>
-                        </div>
-                        <hr>
-                        <h4><small>RECENT POSTS</small></h4>
-                        <br>
+                        <p>Here is the project blog, which covers all the events and activities throughout this bootcamp.</p>
+                        <form id="postForm" class="panel">
+                            <h2>Share an activity or event</h2>
 
-                        <a><h2>How to start Web design</h2></a> 
-                        <h6><span class="glyphicon glyphicon-time"></span> Post by Sean Dean, Oct 20, 2026.</h6>
-                        <h6><span class="label label-success">Web</span></h6><br>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, 
-                            quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                            <p>Read More</p>
-                        <hr>
-                        <h2>Web development</h2>
-                        <h6><span class="glyphicon glyphicon-time"></span> Post by Jane Dane, Sep 27, 2026.</h6>
-                        <h6><span class="label label-danger">Design</span> <span class="label label-primary">Web development</span></h6><br>
-                        <p>Food is my passion. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, 
-                            sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                       
-                        <hr>
-                        <h2>Officially Blogging</h2>
-                        <h6><span class="glyphicon glyphicon-time"></span> Post by Saint Joe, Sep 24, 2026.</h6>
-                        <h6><span class="label label-success">Web</span> <span class="label label-warning">Web</span></h6><br>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, 
-                            quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, 
-                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                            <hr>
-                            <br>
-                            <h4>Leave a Comment:</h4>
-                            <form class="d-flex flex-column" role="submit">
-                                <textarea class="form-control w-50" rows="3" required></textarea>
-                                <button class="btn btn-outline-info align-self-start mt-2" type="submit">
-                                    Submit
-                                </button>
-                            </form>
+                            <label for="author">Your name</label>
+                            <input id="author" name="author" maxlength="60" required/>
+
+                            <label for="title">Title</label>
+                            <input id="title" name="title" maxlength="200" required/>
+
+                            <label for="content">Your post</label>
+                            <textarea id="content" name="content" maxlength="3000" required></textarea>
+
+                            <button type="submit">Publish post</button>
+                        </form>
+
+                        <section aria-labelledby="postsHeading">
+                            <h2 id="postsHeading">Recent posts</h2>
+                            <div id="posts"></div>
+                        </section>
                     </div>
                 </div>
             </div>
@@ -175,4 +153,6 @@
 			</div>
 		</footer>
 		<script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/blog.js"></script>
+    </body>
 </html>

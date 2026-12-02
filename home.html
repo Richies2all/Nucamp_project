@@ -26,10 +26,18 @@
 		<!--Header for logo, profiles and nav buttons-->
 		<header class="hero">
 		<div class="content-container">
-			<img src="img/portfolio-logo.png" alt="Logo here" />
+			<img src="img/portfolio.svg" alt="Logo here" />
 			<div class="hero-text">
 				<h1>Portfolio Project</h1>
 			</div>
+
+			<!--Weather widget-->
+			<div id="weather" class="d-none d-md-flex align-items-center">
+                    <i id="weather-icon"></i>
+                    <span id="weather-temp" class="me-2"></span>
+                    <span id="weather-description" class="me-2 d-none d-lg-inline"></span>
+                    <span id="weather-details" class="ms-2 d-none"></span>
+                </div>
 
 			<!--User login button-->
 
@@ -87,12 +95,12 @@
 							</li>
 							<li class="nav-item">
 								<a class="nav-link" href="blog.html">
-									<i class="fa fa-comment fa-lg"></i> Blogs
+									<i class="fa fa-rss-square"></i> Blogs
 								</a>
 							</li> 
 							<li class="nav-item">
 								<a class="nav-link" href="newsBlog.html">
-									<i class="far fa-newspaper fa-lg"></i> News Blog
+									<i class="fa fa-newspaper-o"></i> News Blog
 								</a>
 							</li>
 						</ul>
@@ -336,5 +344,6 @@
 			</div>
 		</footer>
 		<script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+		<script src="js/weather.js" type="module"></script>
 	</body>
 </html>
