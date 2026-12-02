@@ -89,10 +89,28 @@ header h1 {
     padding: 14px 16px;
 }
 
- .navbar form[role="search"] input[type="search"] {
-    width: auto;
+ /* Navbar search form */
+.navbar form[role="search"] {
+    display: flex;
+    align-items: center;
+    width: 220px;
+    max-width: 100%;
+    flex-shrink: 0;
+    margin-left: 15px;
+}
+
+.navbar form[role="search"] input[type="search"] {
+    width: 150px;
+    min-width: 0;
     flex: 1 1 auto;
-  }
+    box-sizing: border-box;
+}
+
+.navbar form[role="search"] button {
+    width: auto;
+    flex-shrink: 0;
+    margin: 0;
+}
 
 
 .navbar-list a:hover {
@@ -157,9 +175,14 @@ header h1 {
 }
 
 @media (max-width: 500px) {
-  .navbar form[role="search"] {
-    width: 100%;
-  }
+    .navbar form[role="search"] {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .navbar form[role="search"] input[type="search"] {
+        width: 100%;
+    }
 }
 
 /* News blog*/
@@ -251,11 +274,14 @@ button:disabled {
       font: inherit;
     }
 
-    input, textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #cbd2d9;
-      border-radius: 8px;
+    /* Blog post form only */
+    #postForm input,
+    #postForm textarea {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #cbd2d9;
+        border-radius: 8px;
+        box-sizing: border-box;
     }
 
     textarea {

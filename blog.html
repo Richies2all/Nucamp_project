@@ -7,11 +7,11 @@
         <!--Bootstrap style -->
         <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
 
-        <!--Bootstrap style for the label classes in the blog-->
+        <!--Bootstrap style for the label classes in the blog
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
         
-        <!--Bootstrap style for the search icon in the blog-->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <!- Bootstrap style for the search icon in the blog
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"> -->
 
         <!--fonts styles-->
         <link rel="stylesheet" href="node_modules/font-awesome/css/font-awesome.min.css"/>
@@ -36,7 +36,17 @@
 				<div class="hero-text">
 					<h1>Portfolio Project</h1>
 				</div>
+
+                <!--Weather widget-->
+			
+			<div id="weather" class="d-none d-md-flex align-items-center">
+				<i id="weather-icon"></i>
+				<span id="weather-temp" class="ms-2 me-2"></span>
+				<span id="weather-description" class="me-2 d-none d-lg-inline"></span>
+				<span id="weather-details" class="ms-2 d-none"></span>
 			</div>
+
+        </div>
 		</header>
 
 		<!-- Navigation bars-->
@@ -154,5 +164,6 @@
 		</footer>
 		<script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
         <script src="js/blog.js"></script>
+        <script src="js/weather.js" type="module"></script>
     </body>
 </html>
